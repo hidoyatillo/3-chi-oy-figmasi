@@ -1,0 +1,69 @@
+    <!--  RELATED PRODUCTS  -->
+
+    <!-- <section class="related"> 
+      <div class="container">
+        <div class="section-header">
+          <h2>Related Products</h2>
+        </div>
+
+        <div class="related-list">
+         
+
+          <div class="product-card">
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img src="images/p1.png" alt="iPhone" />
+
+            <h4 class="card-title">
+              Apple iPhone 14 Pro Max 128GB Deep Purple
+            </h4>
+
+            <h3 class="card-price">$900</h3>
+
+            <button class="buy-btn">Buy Now</button>
+          </div>
+
+          
+
+          <div class="product-card">
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img src="images/p2.png" alt="iPhone" />
+
+            <h4 class="card-title">Apple iPhone 14 Pro 256GB Gold</h4>
+
+            <h3 class="card-price">$1100</h3>
+
+            <button class="buy-btn">Buy Now</button>
+          </div>
+
+     
+
+          <div class="product-card">
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img src="images/p3.png" alt="iPhone" />
+
+            <h4 class="card-title">Apple iPhone 14 Pro 512GB Silver</h4>
+
+            <h3 class="card-price">$1399</h3>
+
+            <button class="buy-btn">Buy Now</button>
+          </div>
+
+         
+
+          <div class="product-card">
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img src="images/p4.png" alt="iPhone" />
+
+            <h4 class="card-title">Apple iPhone 13 Mini 128GB Pink</h4>
+
+            <h3 class="card-price">$699</h3>
+
+            <button class="buy-btn">Buy Now</button>
+          </div>
+        </div>
+      </div>
+     </section> -->
